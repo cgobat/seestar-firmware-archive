@@ -21,3 +21,4 @@ The packages and their contents are owned by ZWO and/or other third parties; I m
 - [v7.75](https://github.com/cgobat/seestar-firmware-archive/releases/tag/v7.75)
 - [v8.46](https://github.com/cgobat/seestar-firmware-archive/releases/tag/v8.46)
 - [v9.31](https://github.com/cgobat/seestar-firmware-archive/releases/tag/v9.31)
+- [v9.75](https://github.com/cgobat/seestar-firmware-archive/releases/tag/v9.75)
